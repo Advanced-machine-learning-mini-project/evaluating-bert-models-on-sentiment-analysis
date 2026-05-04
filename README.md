@@ -24,8 +24,11 @@ This analysis is inspired by the paper Islam et al. (2024), which does a compara
 - **Text:** Raw movie review (string)
 - **Description:** This dataset is a binary sentiment classification benchmark introduced in Maas et al., ACL 2011. It contains 50k polarized movie reviews scraped directly from IMDB, splited into 25k labeled reviews for training and another 25k for testing, plus additional 50k unlabeled for unsupervised learning. The reviews are labeled only strongly positive (score >= 7/10) or strongly negative (score <= 4/10), so the resulting classification task is difficult, yet clearly defined. Since its release, the dataset has become one of the standard text-classification benchmarks in NLP and sentiment analysis, used to evaluate models including ULMFiT, ELMo, BERT, RoBERTa, XLNet, ALBERT, and DistilBERT. The dataset is commonly accessed through libraries like Hugging Face Datasets (our case), TensorFlow Datasets, Keras, PyTorch.
 - **Sentiment Distribution**:
+  
 ![Sentiment Distribution](./figs/sentiment.png)
+
 - **Sample Reviews**:
+  
 ![Sample reviews](./figs/sample.png)
 
 ## Text Preparation 
